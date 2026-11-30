@@ -1,0 +1,7 @@
+{
+  "version": "1.2.10",
+  "url": "https://github.com/Dopemodz420/DopesCrosshairTool/releases/tag/v1.2.10",
+  "installer": "https://github.com/Dopemodz420/DopesCrosshairTool/releases/download/v1.2.10/SmokeForgeLabsCrosshair-Setup-1.2.10.exe",
+  "notes": "v1.2.10 - The About card now shows the full Smoke-Forge Labs Crosshair logo with its title badge instead of the old crop. Updates still install silently over the same folder and keep your settings.",
+  "mandatory": false
+}

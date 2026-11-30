@@ -1,0 +1,68 @@
+Smoke-Forge Labs Crosshair - Proprietary License
+Copyright (c) 2026 Dopemodz420. All rights reserved.
+
+This software, including the program, its installer, its crosshair images,
+icons, themes, sounds, fonts, documentation and every other file distributed
+with it (together, "the Software"), is proprietary and is licensed, not sold.
+
+PERMISSION TO USE
+
+You are granted a personal, non-exclusive, non-transferable, revocable licence
+to download and install the Software and to use it for your own personal,
+non-commercial purposes on computers you own or control. You may give the
+official download link to other people; they must download it themselves from
+the official release page.
+
+WHAT YOU MAY NOT DO
+
+You may not, in whole or in part:
+
+1. Copy, distribute, publish, upload, mirror, host, sell, rent, lease, lend,
+   sublicense, bundle or otherwise make the Software available to anyone else,
+   including sharing the installer file or any extracted file with another
+   person or on any website, forum, Discord server, file host or repository.
+2. Modify, adapt, translate, patch, repack, re-sign, wrap or create derivative
+   works from the Software.
+3. Reverse engineer, decompile, disassemble or otherwise attempt to derive the
+   source code, design or internal data of the Software, except to the extent
+   that such restriction is expressly prohibited by applicable law.
+4. Extract, reuse or redistribute any part of the Software separately from the
+   Software as a whole - including its crosshair image pack, icon set, themes,
+   sounds and fonts - or use them in another program, mod or product.
+5. Remove, obscure or alter any copyright, trademark or other proprietary
+   notice, or the name "Smoke-Forge Labs".
+6. Claim authorship, ownership or endorsement of the Software or of any of its
+   parts, or present it as your own work or under another name.
+7. Use the Software or its name to promote, endorse or sell anything.
+
+OWNERSHIP
+
+All right, title and interest in and to the Software remain with the copyright
+holder. No rights are granted other than those expressly stated above.
+
+TERMINATION
+
+This licence ends automatically if you breach any of its terms. On termination
+you must stop using the Software and delete every copy you hold.
+
+NO WARRANTY
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and non-infringement. You use it entirely at
+your own risk.
+
+LIMITATION OF LIABILITY
+
+In no event shall the copyright holder be liable for any claim, damages or
+other liability, whether in an action of contract, tort or otherwise, arising
+from, out of or in connection with the Software or its use.
+
+NO AFFILIATION
+
+The Software is an independent third-party overlay. It is not affiliated with,
+endorsed by or supported by any game developer, publisher, platform or
+anti-cheat vendor.
+
+Contact the author through the repository's issue tracker for permission
+requests beyond the scope of this licence.
